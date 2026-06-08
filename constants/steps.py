@@ -1,0 +1,6 @@
+# Conversation flow states
+
+START = "START"
+ASK_ISSUE = "ASK_ISSUE"
+ASK_LOCATION = "ASK_LOCATION"
+PAYMENT = "PAYMENT"
